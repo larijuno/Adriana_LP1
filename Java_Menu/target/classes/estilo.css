@@ -1,0 +1,192 @@
+/* ===== Paleta =====
+   #350a06  vinho escuro      (texto, fundo dos resultados)
+   #56070c  vermelho profundo (cabeçalho, botões do menu)
+   #8f3d38  tijolo            (bordas, hover, erros)
+   #5dc1b9  turquesa          (destaques, botões principais)
+   #9ce0db  turquesa claro    (fundo das janelas)
+*/
+
+.fundo {
+    -fx-background-color: #9ce0db;
+}
+
+/* ---- Cabeçalho ---- */
+.cabecalho {
+    -fx-background-color: #56070c;
+    -fx-padding: 16 24 14 24;
+    -fx-border-color: #ffffff;
+    -fx-border-width: 0 0 4 0;
+}
+
+.subtitulo {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.titulo {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.corpo {
+    -fx-padding: 20;
+}
+
+/* ---- Textos e cartões ---- */
+.regra {
+    -fx-text-fill: #350a06;
+    -fx-font-style: italic;
+    -fx-background-color: rgba(255, 255, 255, 0.45);
+    -fx-background-radius: 8;
+    -fx-padding: 8 12 8 12;
+}
+
+.cartao {
+    -fx-background-color: #f2fbfa;
+    -fx-background-radius: 12;
+    -fx-border-color: #5dc1b9;
+    -fx-border-width: 2;
+    -fx-border-radius: 12;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(53, 10, 6, 0.30), 10, 0.1, 0, 3);
+}
+
+.cartao .label {
+    -fx-text-fill: #350a06;
+    -fx-font-weight: bold;
+}
+
+/* ---- Campos ---- */
+.text-field,
+.password-field {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #8f3d38;
+    -fx-border-radius: 6;
+    -fx-text-fill: #350a06;
+    -fx-padding: 6 8 6 8;
+}
+
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: #5dc1b9;
+    -fx-border-width: 2;
+}
+
+.combo-box,
+.spinner {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #8f3d38;
+    -fx-border-radius: 6;
+}
+
+.combo-box:focused,
+.spinner:focused {
+    -fx-border-color: #5dc1b9;
+    -fx-border-width: 2;
+}
+
+.spinner .text-field {
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+}
+
+.combo-box-popup .list-cell:filled:hover,
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #5dc1b9;
+    -fx-text-fill: #350a06;
+}
+
+/* ---- Botões ---- */
+.botao-principal {
+    -fx-background-color: #5dc1b9;
+    -fx-text-fill: #350a06;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 9 24 9 24;
+    -fx-cursor: hand;
+}
+
+.botao-principal:hover {
+    -fx-background-color: #8f3d38;
+    -fx-text-fill: white;
+}
+
+.botao-principal:pressed {
+    -fx-background-color: #56070c;
+    -fx-text-fill: white;
+}
+
+.botao-menu {
+    -fx-background-color: #56070c;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 9 18 9 18;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+}
+
+.botao-menu:hover {
+    -fx-background-color: #5dc1b9;
+    -fx-text-fill: #350a06;
+}
+
+.botao-menu:pressed {
+    -fx-background-color: #8f3d38;
+    -fx-text-fill: white;
+}
+
+/* botões da parte 2 (objetos): turquesa, para diferenciar dos exercícios */
+.botao-objetos {
+    -fx-background-color: #5dc1b9;
+    -fx-text-fill: #350a06;
+}
+
+.botao-objetos:hover {
+    -fx-background-color: #8f3d38;
+    -fx-text-fill: white;
+}
+
+.botao-objetos:pressed {
+    -fx-background-color: #56070c;
+    -fx-text-fill: white;
+}
+
+/* ---- Resultados ---- */
+.resultado {
+    -fx-background-color: #350a06;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 15px;
+    -fx-background-radius: 10;
+    -fx-padding: 14 16 14 16;
+}
+
+.resultado.sucesso {
+    -fx-background-color: #5dc1b9;
+    -fx-text-fill: #350a06;
+    -fx-font-weight: bold;
+}
+
+.resultado.erro {
+    -fx-background-color: #8f3d38;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.caixa {
+    -fx-control-inner-background: #350a06;
+    -fx-background-color: #350a06;
+    -fx-text-fill: #ffffff;
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 12px;
+    -fx-border-color: #ffffff;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
